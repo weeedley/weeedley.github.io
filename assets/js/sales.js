@@ -13,6 +13,7 @@ window.WEEEDLEY_SALES = {
     singlesDay:     { enabled:true,  saleName:'SINGLES DAY',         discountPercent:15 },
     blackFriday:    { enabled:true,  saleName:'BLACK FRIDAY',        discountPercent:40 },
     cyberWeek:      { enabled:true,  saleName:'CYBER WEEK',          discountPercent:30 },
+    rotfSale:       { enabled:true,  saleName:'REVENGE OF THE FALLEN SALE',          discountPercent:50 },
     christmasSale:  { enabled:true,  saleName:'CHRISTMAS SALE',      discountPercent:25 },
     yearEndSale:    { enabled:true,  saleName:'YEAR-END SALE',       discountPercent:20 },
     off:            { enabled:false, saleName:'',                    discountPercent:0  }
@@ -44,7 +45,7 @@ window.WEEEDLEY_SALES = {
     { enabled:true, saleName:'PATCH NOTES SALE',        discountPercent:15 },
     { enabled:true, saleName:'SERVER MAINTENANCE SALE', discountPercent:20 },
     { enabled:true, saleName:'WHY NOT SALE',            discountPercent:25 },
-    { enabled:true, saleName:'BAD DECISIONS EVENT',     discountPercent:20 }
+    { enabled:true, saleName:'BAD DECISIONS EVENT',     discountPercent:20 },  
   ],
 
   randomSettings:{
