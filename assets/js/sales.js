@@ -30,7 +30,7 @@ window.WEEEDLEY_SALES = {
     { sale:'singlesDay',     from:'11.11',                      to:'12.11' },
     { sale:'blackFriday',    from:'MONDAY BEFORE BLACK FRIDAY', to:'SUNDAY AFTER BLACK FRIDAY' },
     { sale:'cyberWeek',      from:'CYBER MONDAY',               to:'TUESDAY AFTER CYBER MONDAY' },
-    { sale:'rotfSale',       from:'05.12',                      to:'13.12' },    
+    { sale:'rotfSale',       from:'05.12',                      to:'19.12' },    
     { sale:'christmasSale',  from:'20.12',                      to:'26.12' },
     { sale:'yearEndSale',    from:'27.12',                      to:'30.12' }
   ],
